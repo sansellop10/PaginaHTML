@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inicio</title>
+    <link rel="stylesheet" href="CSS/Estilos.css">
+</head>
+    <!-- Index --> 
+    <body>
+         <header class="Header1"> <!-- Cabezera(Index) -->
+            <h1>II Jornadas de Micología</h1>
+            <h5><a href="https://es.wikipedia.org/wiki/Soria" class="soria">Soria</a>, 10 y 11 de Noviembre de 2024</h5> <!-- Enlace a wiquipedia -->
+            <img src="img/logo_hongo.png" alt="logo_hongo" height="150px" class= "imagen_derecha"><!-- Imagen -->
+        </header>
+        <div class = navegacion>
+            <nav><!--Menu de navegacion-->
+                <ul>
+                    <li><a href="Index.html" class="p_actual"><strong>INICIO</strong></a></li><!--subrayar en blanco-->
+                    <li><a href="Programación.html"><strong>PROGRAMACIÓN</strong></a></li>
+                    <li><a href="Inscripción.html"><strong>REGISTRO</strong></a></li>
+                    
+                </ul>
+            </nav>
+        </div>
+        <main><!--Contenido(Index)-->
+            <div class = "seccion1"> 
+                <section ><!--Seccion tabla video-->
+                    <div class="T1">
+                        <h2>Acerca del Evento</h2> <!--Titulo seccion 1-->
+                    </div>
+                   
+                        <table class="tablaVideo">
+                            <tr>
+                                <td>
+                                    <div class="parrafo"><!--Contenido texto tabla-->
+                                        Las Jornadas de Micología reúnen a expertos y amantes de los hongos para compartir conocimientos, explorar su importancia ecológica y disfrutar de actividades prácticas en la naturaleza.
+                                    </div>
+                                </td>
+                                <td>
+                                    <div class="parteVideo"><!-- Contenido vodeo tabla -->
+                                        <video controls width="300">
+                                            <source src="media/video_evento.mp4" type="video/mp4">
+                                        </video>
+                                    </div>
+                                   
+                                </td>
+                            </tr>
+                        </table>
+                </section> 
+            </div>
+            <div class=" espacio"><!-- Espacio para que quede mas estructurado el contenido -->
+                <p> </p>
+            </div>
+            <div class = "seccion2"> <!--Seccion lista con informacion-->
+                <section >
+                    <div class="T2">
+                        <h2>Información Importante</h2><!-- Titulo seccion 2 -->
+                    </div>
+                    <div class="contenedor1"> <!-- Contenedor donde se almacenara la lista 1 -->
+                        <div class= "titdonde">
+                            <h3>¿Dónde?</h3> <!-- El titulo de la lista -->
+                        </div>
+                        <div class = contenido1> <!-- La informacion importante de la lista -->
+                            <ul>
+                                <li>Auditorio municipal</li>
+                                <li>Plaza Mayor de Burgos, 09001</li>
+                                <li>Telf: 947000000</li>
+                                <li>Email: <a class="enlaceEmail" href="mailto:info@jornadasmicologia.org"><strong >info@jornadasmicologia.org</strong></a></li><!-- El correo electronico -->
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="contenedor2"> <!-- Contenedor donde se almacenara la lista 2 -->
+                        <div class="titcuando">
+                            <h3>¿Cuándo?</h3><!-- El titulo de la lista -->
+                        </div>
+                        <div class = contenido2><!-- El contenido de la lista-->
+                            <ul>
+                                <li>Domingo, 10 de marzo, de 10:00 h a 19:00 h</li>
+                                <li>Lunes, 11 de marzo, de 9:00 h a 18:00 h</li>
+                                <strong>Entrada libre con <a class="enlaceInscripcion" href="Inscripción.html">inscripción</a></span> previa</strong><!-- El enlace a la seccion de inscripcion -->
+                            </ul>
+                        </div>
+                    </div>  
+                </section>
+            </div>
+            <div class=" espacio"><!-- Otro espacio para acomodar el contenido-->
+                <p> </p>
+            </div>
+            <div class = "seccion3"> <!--Seccion imagenes-->
+                <section>
+                    <div class="T3"> <!-- Titulo de la seccion-->
+                        <h2>Actividades Destacadas</h2>
+                    </div>
+                    <div class="contenedorImagenes"> <!-- Los contenedores con las imagenes y los pie de fotos con la etiqueta figcaption-->
+                        <figure class="box">
+                            <img src="img/Ident_setas.jpg" alt="Imagen identificación de setas" height="150" class="imagenes">
+                            <figcaption><strong>Taller de identificacion de setas</strong></figcaption>
+                        </figure>
+                        <figure class="box">
+                            <img src="img/cocina_hongos.jpg" alt="Imagen cocina de hongos" height="150" class="imagenes">
+                            <figcaption><strong>Cocina con hongos</strong></figcaption>
+                        </figure>
+                        <figure class="box">
+                            <img src="img/senderismo.jpg" alt="Imagen senderismo" height="150" class="imagenes">
+                            <figcaption><strong>Senderismo micológico</strong></figcaption>
+                        </figure>
+                        <figure class="box">
+                            <img src="img/micologia_medicinal.jpg" alt="Imagen aplicaciones medicinales" height="150" class="imagenes">
+                            <figcaption><strong>Aplicaciones medicinales</strong></figcaption>
+                        </figure>
+                        <figure class="box">
+                            <img src="img/arte_hongos.jpg" alt="Imagen arte hongos" height="150" class="imagenes">
+                            <figcaption><strong>Arte inspirado en hongos</strong></figcaption>
+                        </figure>
+                        <figure class="box">
+                            <img src="img/biotecnologia.jpg" alt="Imagen biotecnologia" height="150" class="imagenes">
+                            <figcaption><strong>Biotecnología y hongos</strong></figcaption>
+                        </figure>
+                        <figure class="box">
+                            <img src="img/juegos.jpg" alt="Imagen juegos" height="150" class="imagenes">
+                            <figcaption><strong>Juegos educativos sobre hongos</strong></figcaption>
+                        </figure>
+                        <figure class="box">
+                            <img src="img/conservacion.jpg" alt="Imagen conservación" height="150" class="imagenes">
+                            <figcaption><strong>conservación de hongos</strong></figcaption>
+                        </figure>
+                    </div>
+                </section>
+            </div>
+            <div class=" espacio"> <!-- Un ultimo espacio -->
+                <p> </p>
+            </div>
+        </main>
+        <footer><!--Pie de pagina-->
+            <p>Actividad realizada por <strong>Santi Selva López</strong> , para la asignatura de Lenguaje de Marcas</p> 
+            <p><address>Curso 2024-2025</address></p> 
+            <!-- El pie de pagina con todo el contenido correspondiente, ademas de unas etiqueta address y strong para indicar el curso y autor y que quede mas visual -->
+        </footer>
+    </body>
+</html>

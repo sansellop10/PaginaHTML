@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registro</title>
+    <link rel="stylesheet" href="CSS/Estilos.css">
+</head>
+<!--Inscripcion-->
+    <body>
+        <div class="seccion1Inscripcion">
+            <header class="Header1"><!--Header(Inscripcion)-->
+                <h1>II Jornadas de Micología</h1>
+                <h5><a href="https://es.wikipedia.org/wiki/Soria" class="soria">Soria</a>, 10 y 11 de Noviembre de 2024</h5>
+                    <img src="img/logo_hongo.png" alt="logo_hongo" height="150px" class= "imagen_derecha">
+                    <!-- Mismo header que en la seccion indice -->
+            </header>
+        </div>
+        <div class = navegacion>
+            <nav><!--Menu de navegacion(Inscripcion)-->
+                <ul>
+                    <li><a href="Index.html"><strong>INICIO</strong></a></li>
+                    <li><a href="Programación.html"><strong>PROGRAMACIÓN</strong></a></li>
+                    <li><a href="Inscripción.html" class="p_actual"><strong>REGISTRO</strong></a></li><!--subrayar en blanco-->
+                </ul>
+            </nav>
+        </div>
+        <main><!--Contenido(Inscripcion)-->
+            <div class="SeccionFormulario">
+                <section> <!--Seccion formulario 1-->
+            
+                        <div class ="TFormulario"><!-- Titulo de la pagina -->
+                            <h2>Registro de las II Jornadas de Micología</h2>
+                        </div>
+                        <!-- Formulario 1 -->
+                        <form action="#" method="get" class="Formulario1"> <!-- Indica que no se almacenara la indormacion en ningun lado y que utilizara el metodo para optener informacion -->
+                         <!-- La leyenda donde se almacena el titulo del formulario -->
+                        <legend class="leyenda1"><strong>Datos personales</strong></legend><br>
+                            <label for="dni"><strong>DNI:</strong></label><br> 
+                            <input
+                                class="input1" 
+                                type="text" 
+                                name="fdni" 
+                                id="dni" 
+                                required 
+                                pattern="[1-9]{8}[A-Z]{1}" 
+                                maxlength="9" 
+                                title="Por favor, introduce un DNI válido"
+                                placeholder="12345678Z"
+                            ><br><br>
+                            
+                            <label for="nombre_completo"><strong>Nombre completo:</strong></label><br>
+                            <input 
+                                class="input1" 
+                                type="text" 
+                                name="fnombre_completo" 
+                                id="nombre_completo" 
+                                required
+                                pattern="([A-Za-zÀ-ÿ\s]+)"
+                                minlength="10"
+                                maxlength="128"
+                                title="Introduce un nombre válido (solo letras y mínimo 10 caracteres)"
+                            ><br><br>
+    
+                            <label for="correo"><strong>Correo electronico:</strong></label><br>
+                            <input
+                                class="input1"  
+                                type="email" 
+                                name="fcorreo" 
+                                id="correo"
+                                required
+                                pattern="[a-z0-9._%+-]+@[a-z0-9.-]+\.[a-z]{2,}$"
+                                title="Introduce un correo electronico valido."
+                            ><br><br>
+                            
+                            <label for="telefono"><strong>Teléfono:</strong></label><br>
+                            <input 
+                                class="input1" 
+                                type="tel" 
+                                name="ftelefono" 
+                                id="telefono"
+                                required
+                                pattern="(\+?\d{1,4}[\s\-]?)?(\(?\d{2,3}\)?[\s\-]?)?\d{4,5}[\s\-]?\d{4}"
+                                title="Introduce un teléfono válido (9-15 dígitos, con o sin prefijo internacional) "
+    
+                            ><br><br>
+                
+                    </form>
+                    </section>
+                    <div class=" espacio">  <!-- Espacio para separar contenido -->
+                        <p> </p>
+                    </div>
+                    <section><!--Seccion formulario 2-->
+                
+                    <form action="#" method="get" ><!-- Indica que no se almacenara la indormacion en ningun lado y que utilizara el metodo para optener informacion -->
+                         <!-- La leyenda donde se almacena el titulo del formulario -->
+                        <legend class="leyenda1"><strong>Intereses en las jornadas</strong></legend> 
+                        <label for="fecha_asistencia"><strong>¿Que talleres te interesan?</strong></label>
+    
+                        <fieldset>
+                            <div class="Formulario2">
+                                <input type="checkbox" class="input2"><label for="Taller1"><strong>Diversidad de hongos</strong></label><br><br>
+                                <input type="checkbox" class="input2"><label for="Taller2"><strong>Hongos y sus aplicaciones prácticas</strong></label><br><br>
+                                <input type="checkbox" class="input2"><label for="Taller3"><strong>Taller práctico: Observación de hongos</strong></label><br><br>
+                                <input type="checkbox" class="input2"><label for="Taller4"><strong>Micología médica</strong></label><br><br>
+                                <input type="checkbox" class="input2"><label for="Taller5"><strong>Micología ambiental</strong></label><br><br>
+                                <input type="checkbox" class="input2"><label for="Taller6"><strong>Avances en el estudio de hongos</strong></label><br><br>
+                                <input type="checkbox" class="input2"><label for="Taller7"><strong>Identificación de hongos comestibles y toxicos</strong></label><br><br><br>
+                            </div>    
+                        </fieldset>
+
+                        <div class=" espacio1"><!--Espacio para acomodar-->
+                            <p> </p>
+                        </div> 
+
+                        <label for="fecha_asistencia"><strong>Motivo de participación:</strong></label><br>
+                        <textarea name="textarea" cols="120" rows="5" required></textarea>
+                        <div class=" espacio">
+                            <p> </p>
+                        </div>
+                        <label for="opciones"><strong>Fecha de asistencia:</strong></label><br>
+                        <select id="opciones" name="opciones" required>
+                            <option value="Por defecto" disabled selected>Elige una fecha:</option>
+                            <option value="opcion1">10 de noviembre</option>
+                            <option value="opcion2">11 de noviembre</option>
+                            <option value="opcion3">Ambos días</option>
+                        </select>
+                        <div class=" espacio">
+                            <p> </p>
+                        </div> 
+                        <input type="checkbox"  required >
+                        <label for="condiciones"><strong>He leído y acepto las condiciones de participación</strong></label><br>
+                        <div class=" espacio">
+                            <p> </p>
+                        </div>
+                        <button type="submit"><strong>Enviar registro</strong></button>
+    
+                    </form>
+                
+            
+                </section>
+            </div>
+            <div class=" espacio"><!-- Espacio para acomodar -->
+                <p> </p>
+            </div>
+        </main>
+        <footer><!--Pie de pagina(Inscripcion)-->
+            <p>Actividad realizada por <strong>Santi Selva López</strong> , para la asignatura de Lenguaje de Marcas</p> 
+            <p><address>Curso 2024-2025</address></p>
+            <!-- El mismo pie de pagina para todas las secciones -->
+        </footer>
+    </body>
+</html>

@@ -1,0 +1,521 @@
+*{ /*Esto se alpicara a toda la pagina para que sea mas facil trabajar con ella*/
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family:'Open Sans', sans-serif;
+    hi h2 h3{
+        font-family: 'Fjalla One', sans-serif;
+    }
+}
+/*Index*/
+/*Inicio(Index)*/
+.Header1{ /*Este es el estilo que compartiran las secciones Index e Inscripcion */
+    text-align: center;
+    background-color: #4a772f;
+    background-image: url("../img/imagen_decorativa.png"); /*Imagen de fondo*/
+    background-position: center;
+    background-size: 50%;
+    height:100%;
+    overflow: hidden; /*Tapa el contenido que no es visible de la imagen*/
+    padding-top: 20px;
+    padding-right: 20%;
+    padding-bottom: 50px;
+    .imagen_derecha{  /*centrar imagen*/
+        float:right ;
+        margin-top: -70px;
+    }
+}
+h1{  /*Estilos del h1*/
+    font-size: 2.8rem;
+    color: white;
+    padding-left: 15%;
+    padding-bottom: 20px;
+    font-weight: bold;
+}
+h5 { 
+    font-size: 1.3rem; 
+    color: #abc4a4;
+    padding-left: 25%;
+    cursor: pointer;   /*Estilos de efectos del h5 que se activaran cuando este el raton encima*/
+    transition: text-shadow 0.3s ease; /* Suaviza el cambio de sombra */
+}
+h5:hover {
+    text-shadow: 0 0 20px #fff, 0 0 40px #fff; /* Sombra al pasar el cursor */
+}
+.soria{  /*Quita el modelo por defecto de los hiperenlaces*/
+    text-decoration: none;
+    color:#abc4a4;
+}
+body{ /*Configura el body*/
+    min-height: 100vh;
+    background-color:#f3f3eb;
+    padding-bottom: 75px;
+}
+/*Menu de navegacion (Index)*/
+.navegacion{
+    height: 100%;
+    background-color:#90b474;
+    background-size:cover ;
+    background-position: center;
+}
+nav{
+    align-items: center;
+    padding-left: 35%; 
+    padding-right: 10%;
+}
+nav ul {
+    list-style-type: none;
+    overflow: hidden;
+    width: 100%;
+}
+nav li {
+    float: left;
+}
+nav li a {
+    display: block;
+    color: white;
+    font-weight: bold;
+    text-align: center;
+    padding: 14px 16px;
+    text-decoration: none;
+}
+nav a.p_actual{ /*Para subrayar la seccion actual*/
+    text-decoration: underline;
+    text-decoration-thickness: 3px; /* Grosor del subrayado */
+    text-underline-offset: 4px; /* Distancia entre el texto y el subrayado */
+}
+nav li a:hover {/*Efecto hover del nav*/
+    background-color: #4a772f; /* Color de fondo al pasar el ratón */
+    border-radius: 5px; /* Bordes redondeados */
+   
+}
+/*Pie de pagina(Index)*/
+footer{ /*Configuracion del pie de pagina*/
+    background-color: #4a772f;
+    color:white;
+    text-align: center;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    bottom: 0;
+    width: 100%;
+    margin-bottom: -80px;/*Para ponerlo abajo, justo despues del main*/
+   
+}
+/*Contenido (Index)*/
+main{
+    width: 80%; /*Para que la pagina ocupe justo el 80%*/
+    padding: 20px;
+    background-color:white; 
+    margin: 0 auto;/*Y para que este centrada*/
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Sombra ligera */ 
+
+}
+.T1{ 
+    background-color: #e5e0d3;
+    text-align: center;
+    color: #4a772f;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    font-weight: bold;
+}
+/*Seccion tabla con video*/
+.seccion1{
+    color:#4a772f;
+    background-color: #e5e0d3;
+    padding: 20px;
+    padding-bottom: 40px;
+}
+.tablaVideo{ /*Estilos para la tabla*/
+    color: #4a772f;
+    background-color: #e5e0d3;
+    width: 100%;
+    border-collapse: collapse;
+}
+.tablaVideo td{ /*Se encarga de los bordes de la tabla*/
+    border: 1px solid #c1cdae;
+    width: 100%;
+}
+.parrafo{/*Estructura el parrafo*/
+    padding-left:10px;
+    padding-top: 40px;
+    padding-bottom: 40px;
+    line-height: 2;
+} 
+.parteVideo{ /*Estructura el video*/
+    margin-left:20px;
+    padding: 1px;
+}
+.espacio{ /*Define el espacio que sirve para acomodar y hacer mas vistosa la pagina*/
+    padding: 20px;
+}
+/*Seccion lista con informacion*/
+.seccion2{
+    background-color: #f9f8f5;
+    padding-bottom: 200px;
+}
+.titdonde, .titcuando{ /*Animacion titulo listas*/
+    color:#4a772f;
+    position: relative;/*No tocar*/
+    display: inline-block; 
+    width: 100%;
+    padding-right: 327px;
+    font-weight: bold;
+}
+
+.titdonde::after{ /*Animacion*/
+    content:" ";
+    position: absolute;/*No tocar*/
+    bottom:-2px;   
+    width: 0;
+    height: 4px;
+    background: #8bb174;
+    transition: width 0.3s ease;
+    font-weight: bold;
+}
+.titdonde:hover::after{ /*Animacion*/
+    width: 100%;  /*animacion para que aparezca la linea*/
+    left: 100;
+}
+.titdonde:not(:hover)::after { /*Animacion*/
+    width: 0; /* La línea desaparece */
+    right:0;
+}
+.titcuando::after{ /*Animacion*/
+    content:" ";
+    position: absolute;/*No tocar*/
+    bottom:-2px;   
+    width: 0;
+    height: 4px;
+    background: #8bb174;
+    transition: width 0.3s ease;
+    font-weight: bold;
+}
+.titcuando:hover::after{/*Animacion*/
+    width: 100%;/*animacion para que aparezca la linea*/
+    left: 100;
+}
+.titcuando:not(:hover)::after { /*Animacion*/
+    width: 0; /* La línea desaparece */
+    right:0;
+}
+.T2{ 
+    color:#4a772f ;
+    text-align: center;
+    padding: 20px;
+    padding-bottom: 70px;
+    font-weight: bold;
+    
+}
+.contenedor1{  /*Este es el contedor donde se almacena la lista junto con el titulo*/
+    float:left; /*Ajusta el contenedor a la izquierda*/
+    padding-left: 20px;/*Se encarga de centrar la lista*/
+    line-height: 2; /*Espacio interlineal*/
+}
+.contenido1 { /*Define los estilos de la lista*/
+    color:black; 
+    padding-left: 30px; /*Se encarga de centrar la lista*/
+}
+.contenedor2{/*Este es el contedor donde se almacena la lista junto con el titulo*/
+  float:right; /*Ajusta el contenedor a la derecha*/
+  padding-right: 150px;/*Se encarga de centrar la lista*/
+  line-height: 2;
+}
+.contenido2{
+    padding-left: 30px ;/*Se encarga de centrar la lista*/
+    color: black;
+}
+.enlaceEmail, .enlaceInscripcion{ /*Se encarga de configurar los estilos de los hiperenlaces que llevan al correo y a la seccion de inscripcion*/
+    color:#4a772f;
+    text-decoration: none;/*Quita los estilos predeterminados de los hiperenlaces*/
+    
+}
+
+.seccion3{
+    background-color: #e5e0d3;
+    margin: 17px;
+    padding-bottom:20px;
+
+}
+/*Seccion imagenes*/
+.T3{
+    color:#4a772f; 
+    text-align: center;
+    padding: 20px;
+    padding-bottom:50px;
+    font-weight: bold;
+    
+}
+.contenedorImagenes{/*Contenedor donde estan agrupadas todas las imagenes con su respectivo pie de foto*/
+    overflow: hidden; /*Oculta el sobrante de las imagenes*/
+    width: 100%;
+}
+.box{ /*Contenedor que almacena la imagen con su pie de foto*/
+    height: auto;
+    width: 22%; /*para agrupar las cuatro imagenes en una sola linea*/
+    float: left; /*Ajusta las imagenes a la izquierda*/
+    margin: 1.5%;/* para separar y cuadrar las imagenes*/
+    border-radius: 5px;/*Redondea las imagenes*/
+    transition: transform 0.3s;/*Indica la duracion de la animacion*/
+
+}
+
+.imagenes{ /*Contenedor donde almacena solo las imagenes*/
+    width: 100%; 
+    height: 150px; /*Altura de 150px*/ 
+    object-fit: cover;/*Para que ocupe todo el contenedor y este centrado*/
+    border-radius: 5px;/*bordes redondeados*/
+
+}
+
+figcaption { /*Contenedor donde almacena solo los pies de foto*/
+    text-align: center;
+    font-size: 14px; 
+    color: #4a772f; 
+    margin-top: 10px; 
+    padding: 0px;
+}
+.box:hover{ /*Animacion hover de las imagenes*/
+    transform: scale(1.05);/*Para que la foto crezca con incremento de 1.05 */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); /*Sobra*/
+}
+/*Programacion*/
+/*Inicio (Programacion)*/
+.seccion1Programacion {/*Header de la seccion programacion*/
+    text-align: center; 
+    flex-direction: column; 
+    justify-content: center; 
+    color: white; 
+    background-image: url("../img/imagen_decorativa.png"); /*la imagen de fondo*/
+    background-color: #4a772f; 
+    background-size: 50%;
+    background-position: center; 
+    height: 100%; 
+    overflow: hidden; 
+    padding-top: 20px; 
+    padding-bottom: 50px; 
+    line-height: 2;
+}
+/*Seccion tabla horario*/
+.seccionTabla{
+    padding-bottom:20px ;
+    background-color:#f9f8f4;
+}
+
+.TTabla{
+    background-color: #f9f8f4;
+    color:#4a772f;
+    text-align: center;
+    padding: 20px;
+    padding-top: 40px;
+
+}
+.tableProgramacion{
+    border-collapse: collapse;/*para que la tabla solo tenga un borde*/
+    color:#4d4d4d 
+}
+.TablaProg {
+    padding-left: 20px; /* Esto hace que la tabla se encoja y se ajuste*/
+    padding-right: 20px;
+}
+
+.TablaProg th { /*ajusta las cendas del th*/
+    background-color: #8bb174;
+    padding-top: 10px;
+    padding-bottom: 10px; 
+}
+
+.TablaProg td { /*ajusta las celdas del td*/
+    background-color: #fff;  
+    padding-top: 5px;
+    padding-bottom: 5px;
+}
+
+.TablaProg th, .TablaProg td { /*establece el color de los bordes*/
+    border: 1px solid #8bb174;
+}
+/*Esta seccion se encarga de colorear las celads segun dice el enunciado*/
+.TablaProg tr:nth-child(even) td:nth-child(1) {
+    background-color: #8bb1746e;
+}
+
+.TablaProg tr:nth-child(even) td:nth-child(2) {
+    background-color: #8bb1746e;
+}
+
+.TablaProg tr:nth-child(odd) td:nth-child(1) {
+    background-color: #f9f8f5;
+}
+
+.TablaProg tr:nth-child(odd) td:nth-child(2) {
+    background-color: #f9f8f5;
+}
+
+.TablaProg tr:nth-child(1) td:nth-child(3) {
+    background-color: #f9f8f5;
+}
+
+.TablaProg tr:nth-child(10) td:nth-child(3) {
+    background-color: #8bb1746e;
+}
+
+.TablaProg tr:nth-child(1) td:nth-child(1) {
+    background-color: #fff ;
+}
+
+.TablaProg tr:nth-child(10) td:nth-child(1) {
+background-color: #fff ;
+}
+/*Esta seccion ajusta las columnas*/
+.Col1{
+    padding-left: 30px;
+    padding-right: 40px;
+   
+}
+.Col2{ 
+    padding-right: 40px;
+    white-space: nowrap;
+    padding-left:30px ;
+   
+}
+.Col3{
+    padding-right: 30px;
+    white-space: nowrap;
+    padding-left: 20px;
+    
+}
+.Col4{
+    padding-left:50px;
+    
+}
+.profesional{
+    padding-left: 10px;
+
+}
+/*Seccion lista horario*/
+.seccionLista{
+    background-color: #e5e0d3;
+    padding-bottom: 20px;
+    color:#4d4d4d
+
+}
+
+.TListasProg{
+    text-align: center;
+    padding-bottom: 20px;
+    color:#4a772f;
+    line-height: 2;
+    font-weight: bold;
+    
+}
+.TLista1, .TLista2{
+    text-align: center;
+    color: #4a772f;
+    padding-bottom: 20px;
+    font-weight: bold;
+}
+/*Se encarga de ajustar las listas*/
+.contenedorLista{ /*Esta seccion se encarga de cojer los contenedores y juntarlos y alinearlos*/
+    width: 100%; 
+    display: flex; 
+    flex-direction: row;
+    align-items: flex-start;
+    
+}
+.wrapper{ /*ajusta cada contenedor por separado*/
+    height: 50%;
+    width: auto;
+    padding: 20px;
+}
+.bloqueLista{
+    padding-bottom: 20px;
+    line-height: 1.2;
+}
+.contenidoLista{
+    padding-left: 80px;
+}
+.contenidoLista2{
+    padding-left: 40px;
+    list-style: none;   
+    
+}
+.ldiferente{
+    list-style: none;
+}
+/*Inscripcion*/
+
+
+/*Seccion de formulario1*/
+.SeccionFormulario{
+    padding: 20px;
+    background-color: #e5e0d3; /*e5e0d3*/
+    
+}
+.TFormulario{
+    color:#4a772f;
+    text-align: center;
+    padding-bottom:20px ;
+}
+.T1Formulario{
+    color: #4a772f;
+    text-align: center;
+    padding-bottom: 20px;
+}
+
+.leyenda1{
+    color: #4a772f;
+    text-align: center;
+    padding-bottom: 20px;
+    font-size: 17px;
+    font-weight: bold;
+}
+/* Estilo para campos válidos */ 
+input:valid, 
+select:valid, 
+textarea:valid { 
+    border-color:#4CAF50; /*Si el campo es valido pinta de el fondo y el borde*/
+    background-color: white;
+} 
+/* Estilo para campos inválidos */ 
+input:invalid, 
+select:invalid, 
+textarea:invalid { 
+    border-color:#FF6347; /*Si el campo es invalido pinta de el fondo y el borde*/
+    background-color: white;
+}
+
+.input1{ /*ajusta los input del formulario*/
+    height: 35px;
+    width: 90%;
+    border-radius: 5px;
+    padding:10px;
+    margin-bottom: 15px;
+
+}
+.parrafoFormulario, label{
+    color:#4d4d4d;
+}
+/*Seccion de formulario 2*/
+.Formulario2{
+    padding-left: 10px;
+    padding-top: 10px;
+}
+textarea{
+    resize: vertical;/*ajusta el textarea para que solo se pueda agarandar en vertical*/
+    border-radius: 5px;/*sedondea el textarea*/
+    padding: 5px;
+}
+button{ /*Boton de enviar*/
+        width: 100%;
+        background-color: #4a772f;
+        color: white;
+        font-weight: bold;
+        border: none; 
+        border-radius: 5px; 
+        padding-top:10px ;
+        padding-bottom:10px ;
+        cursor: pointer; 
+        transition: background-color #8bb174 0.3s ease; /*Configura la transicion del efecto */
+}
+button:hover {
+    background-color: #8bb174; /* Fondo verde más claro al pasar el cursor */
+}
